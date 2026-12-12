@@ -1,58 +1,46 @@
-# Sistema Gamer
+# Casa em Chamas
 
 ## Sobre o projeto
-O Sistema Gamer é um projeto desenvolvido durante o Programa Trilhas, com o objetivo de praticar lógica de programação e manipulação de dados utilizando JavaScript. A aplicação permite gerenciar uma equipe gamer por meio de um menu interativo executado no terminal.
+Casa em Chamas é um jogo interativo desenvolvido como parte das atividades do Programa Trilhas. O projeto apresenta uma experiência de exploração em uma casa em chamas, na qual o jogador precisa tomar decisões e avançar pelos ambientes para cumprir o objetivo de resgate.
+
+## Objetivo
+
+Praticar os fundamentos do desenvolvimento Web, especialmente a estruturação de páginas e a navegação utilizando HTML.
 
 ## Tecnologias utilizadas
-- JavaScript
-- Node.js
-- prompt-sync
-  
-## Funcionalidades
-- Cadastrar jogadores.
-- Excluir jogadores.
-- Mostrar os integrantes da equipe.
-- Calcular a média de pontuação.
-- Buscar jogadores.
-- Atualizar pontuações.
-- Encerrar o programa.
+
+- HTML
+
+##  Características do projeto
+
+- Ambientação temática de resgate.
+- Navegação entre páginas e ambientes.
+- Escolhas que permitem avançar na experiência do jogo.
+- Estrutura desenvolvida com HTML.
 
 ## Como executar
 
-1. Instale o Node.js.
-2. Clone este repositório:
+1. Clone o repositório:
 
 ```bash
-git clone https://github.com/elicaqueiros/Sistema-gamer.git
+git clone https://github.com/elicaqueiros/casa-em-chamas.git
 ```
 
-3. Entre na pasta:
+2. Entre na pasta:
 
 ```bash
-cd Sistema-gamer
+cd casa-em-chamas
 ```
 
-4. Instale a dependência:
-
-```bash
-npm install prompt-sync
-```
-
-5. Execute o arquivo JavaScript principal:
-
-```bash
-node index.js
-```
+3. Abra o arquivo `index.html` no navegador.
 
 ## Aprendizados
-Este projeto permitiu praticar:
+Durante o desenvolvimento, foram praticados:
 
-- Variáveis e estruturas condicionais.
-- Arrays.
-- Funções.
-- Laços de repetição.
-- Manipulação de dados.
-- Entrada de informações pelo terminal.
+- Estrutura básica do HTML.
+- Utilização de links para navegação.
+- Organização de conteúdo em páginas.
+- Construção de uma experiência interativa utilizando recursos HTML.
 
 ## Desenvolvido por Élica Queirós
-Projeto desenvolvido como atividade do Programa Trilhas.
+Projeto desenvolvido como atividade prática do Programa Trilhas.
